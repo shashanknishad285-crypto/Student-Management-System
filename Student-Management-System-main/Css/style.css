@@ -1,0 +1,206 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Inter", Arial, sans-serif;
+
+  background: url('cloud.jpg') center/cover no-repeat fixed;
+}
+
+.main-card {
+  width: 85%;
+  margin: 40px auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0px 30px 50px rgba(0,0,0,0.35);  
+  overflow: hidden;
+}
+
+.card-header {
+  text-align: center;
+  padding: 45px 20px 30px;
+  background: linear-gradient(135deg, #5a5ce6, #9b4fff);
+  color: white;
+}
+
+.card-header h1 {
+  margin: 0;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.card-header p {
+  margin-top: 8px;
+  opacity: 0.95;
+  font-size: 16px;
+}
+
+.tabs {
+  display: flex;
+  background: #f8f9fc;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.tab {
+  flex: 1;
+  padding: 15px;
+  font-size: 16px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: #6b7280;
+}
+
+.tab.active {
+  color: #4f46e5;
+  font-weight: 600;
+  border-bottom: 3px solid #4f46e5;
+}
+
+.content {
+  padding: 30px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.section-header h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #1f2937;
+}
+
+.btn-primary {
+  background: #2563eb;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.table th {
+  background: #f3f4f6;
+  padding: 14px;
+  text-align: left;
+  color: #374151;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.table td {
+  padding: 14px;
+  color: #374151;
+}
+
+.table .empty {
+  padding: 30px;
+  text-align: center;
+  color: #6b7280;
+  font-style: italic;
+  background: #fafafa;
+}
+
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 450px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  transform: scale(0.9);
+  transition: transform 0.3s ease;
+}
+        
+.modal-backdrop.open .modal-content {
+   transform: scale(1);
+}
+
+.modal-content h3 {
+   margin-top: 0;
+   color: #4f46e5;
+   border-bottom: 1px solid #f3f4f6;
+   padding-bottom: 15px;
+   margin-bottom: 20px;
+}
+
+.modal-content label {
+   display: block;
+   margin-top: 15px;
+   margin-bottom: 5px;
+   font-weight: 500;
+   color: #374151;
+   font-size: 14px;
+ }
+
+ .modal-content input, .modal-content select {
+   width: 100%;
+   padding: 10px;
+   border: 1px solid #d1d5db;
+   border-radius: 6px;
+   box-sizing: border-box; 
+   font-size: 14px;
+ }
+        
+ .modal-actions {
+   margin-top: 30px;
+   display: flex;
+   justify-content: flex-end;
+   gap: 10px;
+ }
+
+@media (max-width: 768px) {
+  .main-card {
+     margin: 10px auto;
+     border-radius: 0;
+     width: 100%;
+  }
+  .card-header h1 {
+     font-size: 24px;
+  }
+  .content {
+     padding: 15px;
+  }
+  .section-header {
+     flex-direction: column;
+     align-items: flex-start;
+     gap: 10px;
+  }
+}
+ 
